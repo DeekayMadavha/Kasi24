@@ -207,8 +207,80 @@ export default function LandingPage() {
         </ol>
       </section>
 
-      <section className="wrap" id="about">
+      <section className="wrap about" id="about" aria-labelledby="about-title">
+        <div className="about__hero">
+          <div className="about__intro">
+            <span className="about__eyebrow">About Kasi24</span>
+            <h2 id="about-title">Local stays. Local services. <em>Real people.</em></h2>
+            <p>
+              Finding a room or a place to rent in the township often means word of mouth, notice boards and a lot of walking.
+              Kasi24 brings local accommodation into one place, starting with Khayelitsha Site B and Site C, so you can search,
+              compare and contact the person offering it.
+            </p>
+            <p className="about__built">Built by <strong>G-Labs</strong> for the community it serves.</p>
+          </div>
+          <div className="about__visual" aria-hidden="true">
+            <img className="about__photo about__photo--main" src={heroHouse} alt="" />
+            <img className="about__photo about__photo--small" src={heroBedroom} alt="" />
+            <div className="about__badge"><strong>Starting in</strong><span>Khayelitsha Site B &amp; Site C</span></div>
+          </div>
+        </div>
+
+        <ul className="about__facts">
+          <li><strong>Site B + C</strong><span>where we start</span></li>
+          <li><strong>No payments</strong><span>enquiries only</span></li>
+          <li><strong>Reviewed first</strong><span>before a listing goes live</span></li>
+          <li><strong>Services next</strong><span>after accommodation</span></li>
+        </ul>
+
+        <div className="about__values">
+          <article>
+            <span className="about__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M8 12h8M13 8l4 4-4 4M4 5h6M4 19h6" /></svg>
+            </span>
+            <h3>We connect, we don&apos;t book</h3>
+            <p>Kasi24 takes no bookings or payments. You send an enquiry and agree everything directly with the provider.</p>
+          </article>
+          <article>
+            <span className="about__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Zm-3 9 2 2 4-4" /></svg>
+            </span>
+            <h3>Checked before it goes live</h3>
+            <p>Providers are verified and every listing is reviewed by our team before customers can see it.</p>
+          </article>
+          <article>
+            <span className="about__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+            </span>
+            <h3>Private by default</h3>
+            <p>Exact addresses are not shown publicly. You only see the area until you are in touch.</p>
+          </article>
+        </div>
+
+        <div className="about__audience">
+          <div className="about__card">
+            <h3>Looking for a place?</h3>
+            <p>Search by area, type and rent, shortlist your favourites and send an enquiry.</p>
+            <Link to="/search" className="btn btn--primary">Browse stays</Link>
+          </div>
+          <div className="about__card about__card--dark">
+            <h3>Have a place to let?</h3>
+            <p>Create a provider profile, add your listing and reach people looking in your community.</p>
+            <Link to="/provider" className="btn btn--gold">List your stay</Link>
+          </div>
+        </div>
+
+        <div className="about__contact">
+          <span className="about__icon about__icon--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+          </span>
+          <p>Questions or feedback? Email us at <a href="mailto:dakalo.madavha@icloud.com">dakalo.madavha@icloud.com</a></p>
+        </div>
+      </section>
+
+      <section className="wrap">
         <div className="cta">
+
           <div>
             <h2>Have a room to let?</h2>
             <p>List your accommodation for free and reach people looking in your community.</p>
