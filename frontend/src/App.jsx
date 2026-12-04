@@ -5,7 +5,7 @@ import AppRoutes from './routes/AppRoutes';
 
 export default function App() {
   const { pathname } = useLocation();
-  const fullWidth = pathname === '/' || pathname === '/services';
+  const fullWidth = ['/', '/services', '/search'].includes(pathname);
   return (
     <div className="app">
       <Header />
